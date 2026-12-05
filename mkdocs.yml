@@ -1,0 +1,36 @@
+site_name: Microsoft 365 Administrator Training
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.sections
+    - navigation.expand
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+nav:
+  - Home: index.md
+  - "1. Cloud Fundamentals": module-1.md
+  - "2. M365 Subscriptions": module-2.md
+  - "3. Users, Groups & Roles": module-3.md
+  - "4. Microsoft Entra ID": module-4.md
+  - "5. M365 Admin Center": module-5.md
+  - "6. Exchange Admin Center": module-6.md
+  - "7. SharePoint & OneDrive": module-7.md
+  - "8. Teams Admin Center": module-8.md
+  - "9. Defender & Purview": module-9.md
+  - "10. Intune Fundamentals": module-10.md
+  - "11. Intune Practical Admin": module-11.md
